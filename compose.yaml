@@ -3,7 +3,7 @@
 name: loafkin
 services:
   db:
-    image: docker.io/library/postgres:18@sha256:eece53c7c4410fb9c6556a19b8e0f2d61708a5893e2aa0a1e3c716661374ab18
+    image: docker.io/library/postgres:18@sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579
     environment:
       POSTGRES_USER: loafkin
       POSTGRES_HOST_AUTH_METHOD: trust
